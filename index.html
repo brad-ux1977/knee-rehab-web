@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f8fcf">
+<title>Recuperare genunchi</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+<header id="top">
+  <div class="top-row">
+    <div>
+      <div id="dayline" class="dayline"></div>
+      <div id="phaseline" class="phaseline"></div>
+    </div>
+    <button id="warnBtn" class="warn-btn" aria-label="Când suni medicul">⚠️ Medic</button>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<nav id="tabs">
+  <button data-tab="today" class="on"><span>🏠</span>Azi</button>
+  <button data-tab="progress"><span>📅</span>Progres</button>
+  <button data-tab="checkups"><span>🩺</span>Controale</button>
+  <button data-tab="info"><span>ℹ️</span>Info</button>
+  <button data-tab="settings"><span>⏰</span>Mementouri</button>
+</nav>
+
+<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true"></div>
+<div id="toast" class="toast hidden"></div>
+
+<script src="figures.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
