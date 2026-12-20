@@ -81,7 +81,7 @@ function plan() {
 }
 const surgeryDate = () => state.surgeryDate || rawPlan().surgeryDate || null;
 const profile = () => state.profile || {};
-const dayNo = (date = todayStr()) => diffDays(surgeryDate(), date);       // surgery day = day 0
+const dayNo = (date = todayStr()) => surgeryDate() ? diffDays(surgeryDate(), date) : 0;       // surgery day = day 0 (0 until the date is set)
 const weekNo = (date = todayStr()) => Math.floor(dayNo(date) / 7) + 1;
 function duePhaseIndex(date = todayStr()) {
   const w = weekNo(date), ph = plan().phases;
